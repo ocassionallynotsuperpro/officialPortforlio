@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>Graphic Design - Read More</title>
+    <link rel="stylesheet" href="assets/gd.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Deth</a>
+        <nav>
+            <a href="#" class="active">Graphic Design</a>
+            <a href="index.html">Go Back</a>
+        </nav>
+    </header>
+
+    <section class="graphic-design">
+        <div class="photo-grid-container">
+            <h2 class="heading">Design <span>Portfolio</span></h2>
+            <div class="photo-grid">
+                <div class="photo-item" data-index="0">
+                    <img src="rm/gp9.jpg" alt="Player Card Design">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-item" data-index="1">
+                    <img src="rm/gp24.jpg" alt="Poster Design">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-item" data-index="2">
+                    <img src="rm/gp20.jpg" alt="Player Design">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-item" data-index="3">
+                    <img src="rm/lg4.jpg" alt="Logo Design">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+            <button class="view-all-btn" id="viewAllBtn">View All Designs</button>
+            
+            <!-- Design Process Section -->
+            <div class="design-process">
+                <h4>My Design Process</h4>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-title">Research</div>
+                        <div class="step-desc">Understanding the project requirements and target audience</div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-title">Concept</div>
+                        <div class="step-desc">Brainstorming ideas and creating initial sketches</div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-title">Design</div>
+                        <div class="step-desc">Creating detailed designs with attention to detail</div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <div class="step-title">Refine</div>
+                        <div class="step-desc">Polishing the design based on feedback</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-container">
+            <h2 class="heading">Featured <span>Projects</span></h2>
+            
+            <div class="project-box">
+                <h3>Brand Identity Design</h3>
+                <p>Complete brand identity package including logo design, color palette, typography, and brand guidelines for a tech startup. The design reflects innovation and trustworthiness while maintaining a modern aesthetic.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Adobe Illustrator</span>
+                    <span class="tech-tag">Adobe Photoshop</span>
+                    <span class="tech-tag">InDesign</span>
+                    <span class="tech-tag">Figma</span>
+                    <span class="tech-tag">Affinity</span>
+                </div>
+                <a href="https://example.com/brand-identity" target="_blank" class="project-link">View Project</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Sport Design</h3>
+                <p>Graphic design for a sports brand, including team posters, match-day visuals, social media graphics, and promotional banners. The designs focus on energy, motion, and brand identity, helping increase fan engagement and strengthen the team’s visual presence across digital platforms.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Adobe Photoshop</span>
+                    <span class="tech-tag">Adobe Illustrator</span>
+                    <span class="tech-tag">Affinity</span>
+                    <span class="tech-tag">Canva</span>
+                </div>
+                <a href="https://example.com/marketing-campaign" target="_blank" class="project-link">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slideshow Modal -->
+    <div id="slideshowModal" class="slideshow-modal">
+        <span class="close-modal">&times;</span>
+        <div class="slideshow-container">
+            <div class="slide">
+                <img src="rm/gp9.jpg" alt="Player Card Design">
+                <div class="slide-caption">Player Card Design - Complete visual identity for in its club or busineses company</div>
+            </div>
+            <div class="slide">
+                <img src="rm/gp24.jpg" alt="Poster Design">
+                <div class="slide-caption">Poster Design - Event promotion with bold typography & Sport Poster Designing</div>
+            </div>
+            <div class="slide">
+                <img src="rm/gp20.jpg" alt="Player Design">
+                <div class="slide-caption">Player Design - Modern aesthetics for football player designing</div>
+            </div>
+            <div class="slide">
+                <img src="rm/lg4.jpg" alt="Logo Design">
+                <div class="slide-caption">Logo Design - Minimalist logo for sustainable brand</div>
+            </div>
+            <div class="slide">
+                <img src="rm/gp29.jpg" alt="Product Design">
+                <div class="slide-caption">Packaging Design - Product Desinging for Sport, Bussinese Owner...etc</div>
+            </div>
+            <div class="slide">
+                <img src="rm/gp1.jpg" alt="Brand Designing">
+                <div class="slide-caption">Editorial Design - Clothes Designing with a modern aesthetic for streetwear & fashion</div>
+            </div>
+            
+            <a class="prev">&#10094;</a>
+            <a class="next">&#10095;</a>
+        </div>
+        <div class="slide-dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+     <section class="graphic-design">
+        <div class="photo-vrid-container">
+            <h2 class="heading">Designing <span>Experience</span></h2>
+            <div class="photo-vrid">
+                <div class="photo-vtem" data-index="0">
+                    <img src="rm/gp21.jpg" alt="Brand Identity Design">
+                    <div class="photo-vverlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-vtem" data-index="1">
+                    <img src="rm/gp27.jpg" alt="Poster Design">
+                    <div class="photo-vverlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-vtem" data-index="2">
+                    <img src="rm/gp11.jpg" alt="UI/UX Design">
+                    <div class="photo-vverlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-vtem" data-index="3">
+                    <img src="rm/gp14.jpg" alt="Logo Design">
+                    <div class="photo-vverlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>&copy; 2026 by Deth | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Get modal elements
+        const modal = document.getElementById('slideshowModal');
+        const modalSlides = document.querySelectorAll('.slide');
+        const modalDots = document.querySelectorAll('.dot');
+        const photoItems = document.querySelectorAll('.photo-item');
+        const viewAllBtn = document.getElementById('viewAllBtn');
+        const closeModal = document.querySelector('.close-modal');
+        const prevBtn = document.querySelector('.prev');
+        const nextBtn = document.querySelector('.next');
+        
+        let slideIndex = 0;
+        
+        // Function to open modal with specific slide
+        function openModal(index) {
+            modal.style.display = 'flex';
+            showSlide(index);
+        }
+        
+        // Function to close modal
+        function closeModalFunc() {
+            modal.style.display = 'none';
+        }
+        
+        // Function to show specific slide
+        function showSlide(index) {
+            // Hide all slides
+            modalSlides.forEach(slide => slide.style.display = 'none');
+            
+            // Remove active class from all dots
+            modalDots.forEach(dot => dot.classList.remove('active'));
+            
+            // Handle index bounds
+            if (index >= modalSlides.length) {
+                slideIndex = 0;
+            } else if (index < 0) {
+                slideIndex = modalSlides.length - 1;
+            } else {
+                slideIndex = index;
+            }
+            
+            // Show current slide and activate corresponding dot
+            modalSlides[slideIndex].style.display = 'block';
+            modalDots[slideIndex].classList.add('active');
+        }
+        
+        // Function to show next slide
+        function nextSlide() {
+            showSlide(slideIndex + 1);
+        }
+        
+        // Function to show previous slide
+        function prevSlide() {
+            showSlide(slideIndex - 1);
+        }
+        
+        // Event listeners for photo items
+        photoItems.forEach(item => {
+            item.addEventListener('click', function() {
+                const index = parseInt(this.getAttribute('data-index'));
+                openModal(index);
+            });
+        });
+        
+        // Event listener for view all button
+        viewAllBtn.addEventListener('click', function() {
+            openModal(0);
+        });
+        
+        // Event listener for close button
+        closeModal.addEventListener('click', closeModalFunc);
+        
+        // Event listeners for prev/next buttons
+        prevBtn.addEventListener('click', prevSlide);
+        nextBtn.addEventListener('click', nextSlide);
+        
+        // Event listeners for dots
+        modalDots.forEach((dot, index) => {
+            dot.addEventListener('click', function() {
+                showSlide(index);
+            });
+        });
+        
+        // Close modal when clicking outside of it
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                closeModalFunc();
+            }
+        });
+        
+        // Initialize first slide
+        showSlide(0);
+        
+        // Auto-advance slides every 5 seconds
+        setInterval(nextSlide, 5000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>Web Development - Portfolio</title>
+    <link rel="stylesheet" href="assets/wb.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Deth</a>
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav id="navbar">
+            <a href="#" class="active">Web Development</a>
+            <a href="index.html">Go Back</a>
+        </nav>
+    </header>
+
+    <section class="web-dev">
+        <div class="photo-grid-container">
+            <h2 class="heading">Project <span>Showcase</span></h2>
+            <div class="photo-grid">
+                <div class="photo-item" data-index="0">
+                    <img src="rm/wbsfc1.jpg" alt="E-commerce Platform">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-item" data-index="1">
+                    <img src="rm/wbvk1.jpg" alt="Task Management App">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-item" data-index="2">
+                    <img src="rm/wbsh5.jpg" alt="Social Media Dashboard">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="photo-item" data-index="3">
+                    <img src="rm/wbsfc3.jpg" alt="Portfolio Website">
+                    <div class="photo-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+            <button class="view-all-btn" id="viewAllBtn">View All Projects</button>
+            
+            <!-- Web Development Process Section -->
+            <div class="web-process">
+                <h4>Web Development Process</h4>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-title">Planning</div>
+                        <div class="step-desc">Understanding requirements and creating a roadmap</div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-title">Design</div>
+                        <div class="step-desc">Creating wireframes and visual design</div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-title">Development</div>
+                        <div class="step-desc">Building the application with clean code</div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <div class="step-title">Testing</div>
+                        <div class="step-desc">Ensuring quality and fixing issues</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-container">
+            <h2 class="heading">Recent <span>Projects</span></h2>
+            
+            <div class="project-box">
+                <h3>E-commerce Platform</h3>
+                <p>A fully responsive e-commerce platform with advanced filtering, payment integration, and inventory management. This project showcases my ability to create complex web applications with user-friendly interfaces.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Javascript</span>
+                    <span class="tech-tag">MongoDB</span>
+                    <span class="tech-tag">Stripe API</span>
+                </div>
+                <a href="https://example.com/ecommerce" target="_blank" class="project-link">View Project</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Sport Site</h3>
+                <p>A collaborative sport site with real-time updates, drag-and-drop functionality, and team collaboration features. This project demonstrates my skills in creating interactive web applications.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">Vuex</span>
+                    <span class="tech-tag">CSS Grid</span>
+                </div>
+                <a href="https://example.com/sport-site" target="_blank" class="project-link">View Project</a>
+            </div>
+
+            <div class="project-box">
+                <h3>Educational Gathering Site</h3>
+                <p>A collaborative educational platform designed to bring students, teachers, and professionals together in one space. The site features event management, discussion forums, resource sharing, and live session scheduling. This project highlights my ability to design user-focused platforms, manage real-time interactions, and organize educational content effectively.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">Javascript</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">MongoDB</span>
+                </div>
+                <a href="https://example.com/educational-site" target="_blank" class="project-link">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slideshow Modal -->
+    <div id="slideshowModal" class="slideshow-modal">
+        <span class="close-modal">&times;</span>
+        <div class="slideshow-container">
+            <div class="slide">
+                <img src="rm/wbsfc1.jpg" alt="E-commerce Platform">
+                <div class="slide-caption">E-commerce Platform - Full-stack application with React and Node.js</div>
+            </div>
+            <div class="slide">
+                <img src="rm/wbvk1.jpg" alt="Company Website">
+                <div class="slide-caption">Company Website - Responsive design with modern UI/UX</div>
+            </div>
+            <div class="slide">
+                <img src="rm/wbsh5.jpg" alt="Social Media Dashboard">
+                <div class="slide-caption">Sport Site - Real-time updates and team collaborations</div>
+            </div>
+            <div class="slide">
+                <img src="rm/wbsfc3.jpg" alt="Portfolio Website">
+                <div class="slide-caption">Sport Site - Real-time updates and team collaboration</div>
+            </div>
+            <div class="slide">
+                <img src="rm/wbvk4.jpg" alt="Company Website">
+                <div class="slide-caption">Weather App - Location-based weather information</div>
+            </div>
+            <div class="slide">
+                <img src="rm/wbsfc2.jpg" alt="Sport Site">
+                <div class="slide-caption">Sport Site - Real-time updates and team collaboration</div>
+            </div>
+            
+            <a class="prev">&#10094;</a>
+            <a class="next">&#10095;</a>
+        </div>
+        <div class="slide-dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>&copy; 2026 by Deth | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navbar = document.getElementById('navbar');
+        
+        menuToggle.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                navbar.classList.remove('active');
+            });
+        });
+        
+        // Get modal elements
+        const modal = document.getElementById('slideshowModal');
+        const modalSlides = document.querySelectorAll('.slide');
+        const modalDots = document.querySelectorAll('.dot');
+        const photoItems = document.querySelectorAll('.photo-item');
+        const viewAllBtn = document.getElementById('viewAllBtn');
+        const closeModal = document.querySelector('.close-modal');
+        const prevBtn = document.querySelector('.prev');
+        const nextBtn = document.querySelector('.next');
+        
+        let slideIndex = 0;
+        
+        // Function to open modal with specific slide
+        function openModal(index) {
+            modal.style.display = 'flex';
+            showSlide(index);
+        }
+        
+        // Function to close modal
+        function closeModalFunc() {
+            modal.style.display = 'none';
+        }
+        
+        // Function to show specific slide
+        function showSlide(index) {
+            // Hide all slides
+            modalSlides.forEach(slide => slide.style.display = 'none');
+            
+            // Remove active class from all dots
+            modalDots.forEach(dot => dot.classList.remove('active'));
+            
+            // Handle index bounds
+            if (index >= modalSlides.length) {
+                slideIndex = 0;
+            } else if (index < 0) {
+                slideIndex = modalSlides.length - 1;
+            } else {
+                slideIndex = index;
+            }
+            
+            // Show current slide and activate corresponding dot
+            modalSlides[slideIndex].style.display = 'block';
+            modalDots[slideIndex].classList.add('active');
+        }
+        
+        // Function to show next slide
+        function nextSlide() {
+            showSlide(slideIndex + 1);
+        }
+        
+        // Function to show previous slide
+        function prevSlide() {
+            showSlide(slideIndex - 1);
+        }
+        
+        // Event listeners for photo items
+        photoItems.forEach(item => {
+            item.addEventListener('click', function() {
+                const index = parseInt(this.getAttribute('data-index'));
+                openModal(index);
+            });
+        });
+        
+        // Event listener for view all button
+        viewAllBtn.addEventListener('click', function() {
+            openModal(0);
+        });
+        
+        // Event listener for close button
+        closeModal.addEventListener('click', closeModalFunc);
+        
+        // Event listeners for prev/next buttons
+        prevBtn.addEventListener('click', prevSlide);
+        nextBtn.addEventListener('click', nextSlide);
+        
+        // Event listeners for dots
+        modalDots.forEach((dot, index) => {
+            dot.addEventListener('click', function() {
+                showSlide(index);
+            });
+        });
+        
+        // Close modal when clicking outside of it
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                closeModalFunc();
+            }
+        });
+        
+        // Initialize first slide
+        showSlide(0);
+        
+        // Auto-advance slides every 5 seconds
+        setInterval(nextSlide, 5000);
+    </script>
+</body>
+</html>
